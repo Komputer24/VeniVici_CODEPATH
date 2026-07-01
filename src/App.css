@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  background-image: url("https://cdn2.thecatapi.com/images/MTY3ODIyMQ.jpg");
+  background-size: cover;
+  background-position: center;
+  font-family: Arial;
+}
+
+.App {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px;
+}
+
+.discover {
+  width: 600px;
+  min-height: 600px;
+  background: rgba(0,0,0,.75);
+  color: white;
+  text-align: center;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.discover img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+.attributes {
+  margin: 20px;
+}
+
+.attributes button {
+  margin: 5px;
+  padding: 10px;
+  border: none;
+  background: goldenrod;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.discoverButton {
+  margin-top: 20px;
+  padding: 12px 25px;
+  cursor: pointer;
+}
+
+.banList {
+  width: 220px;
+  background: #555;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.ban {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  background: salmon;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
